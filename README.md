@@ -80,41 +80,6 @@ VoicePay-CrewAI/
 `-- README.md           # Project documentation
 ```
 
-## Installation
-
-Open PowerShell in the project folder:
-
-```powershell
-cd C:\Users\HARSH\AI_Work\VoicePay-CrewAI
-```
-
-Create and activate a virtual environment:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-Install dependencies:
-
-```powershell
-pip install -r requirements.txt
-```
-
-Create a local `.env` file:
-
-```powershell
-Copy-Item .env.example .env
-```
-
-Add your OpenAI API key to `.env`:
-
-```text
-OPENAI_API_KEY=your_openai_api_key_here
-```
-
-Do not commit `.env` to GitHub.
-
 ## Usage
 
 Start the Streamlit app:
